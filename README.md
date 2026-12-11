@@ -1,10 +1,9 @@
-```html
 <!-- ======================================= -->
 <!--                  BANNER                 -->
 <!-- ======================================= -->
 
 <p align="center">
-  <img src="assets/banner.png" width="100%" alt="Roberta - Back-End Developer"/>
+  <img src="./assets/banner.png" width="100%" alt="Roberta - Back-End Developer"/>
 </p>
 
 <!-- ======================================= -->
@@ -12,7 +11,7 @@
 <!-- ======================================= -->
 
 <p align="center">
-  <img src="assets/playerProfile.png" width="100%" alt="Player Profile"/>
+  <img src="./assets/playerProfile.png" width="100%" alt="Player Profile"/>
 </p>
 
 <!-- ======================================= -->
@@ -20,7 +19,7 @@
 <!-- ======================================= -->
 
 <p align="center">
-  <img src="assets/aboutMe.png" width="100%" alt="About Me"/>
+  <img src="./assets/aboutMe.png" width="100%" alt="About Me"/>
 </p>
 
 <!-- ======================================= -->
@@ -28,7 +27,7 @@
 <!-- ======================================= -->
 
 <p align="center">
-  <img src="assets/skills.png" width="100%" alt="Skills"/>
+  <img src="./assets/skills.png" width="100%" alt="Skills"/>
 </p>
 
 <!-- ======================================= -->
@@ -41,4 +40,3 @@
   <br/>
   <b>Continue? Always. ♡</b>
 </p>
-```
