@@ -1,16 +1,92 @@
-<h1 align="center">Hello!! I'm Roberta Santos</h1>
-<h3 align="center">A Computer Science student, diving into tech world 🌐</h3>
+# 🎮 PLAYER PROFILE — ROBERTA
 
-- 🔭 I’m currently working as a Back-end apprentice.
+\<div align="center">
 
-- 🌱 I’m currently learning .NET
+\<img src="[https://capsule-render.vercel.app/api?type=venom&height=180&color=0:171927,50\:C6B4E8,100\:F2A8C7&text=ROBERTA&fontColor=F9F4FC&fontSize=65&fontAlignY=45&desc=PLAYER%20TWO%20%E2%80%94%20BACK-END%20DEVELOPER&descSize=13&descAlignY=68&animation=fadeIn](https://capsule-render.vercel.app/api?type=venom\&height=180\&color=0:171927,50\:C6B4E8,100\:F2A8C7\&text=ROBERTA\&fontColor=F9F4FC\&fontSize=65\&fontAlignY=45\&desc=PLAYER%20TWO%20%E2%80%94%20BACK-END%20DEVELOPER\&descSize=13\&descAlignY=68\&animation=fadeIn)" width="100%" />
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="linkedin.com/in/www.linkedin.com/in/roberta-santos-9494a8279" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="www.linkedin.com/in/roberta-santos-9494a8279" height="30" width="40" /></a>
-</p>
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=3000&pause=1000&color=F2A8C7&center=true&vCenter=true&width=500&lines=INSERT+COIN+TO+START...;Loading+developer+profile...;ULTIMATE+BACK-END+DEVELOPER;Let](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=14\&duration=3000\&pause=1000\&color=F2A8C7\&center=true\&vCenter=true\&width=500\&lines=INSERT+COIN+TO+START...;Loading+developer+profile...;ULTIMATE+BACK-END+DEVELOPER;Let)'s+build+something+awesome!" />
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cs/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/csharp/csharp-original.svg" alt="csharp" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.cypress.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/6e46ec1fc23b60c8fd0d2f2ff46db82e16dbd75f/icons/cypress.svg" alt="cypress" width="40" height="40"/> </a> <a href="https://dotnet.microsoft.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/dot-net/dot-net-original-wordmark.svg" alt="dotnet" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://www.selenium.dev" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/detain/svg-logos/780f25886640cef088af994181646db2f6b1a3f8/svg/selenium-logo.svg" alt="selenium" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> </p>
+\</div>
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=rbtxzsd&show_icons=true&locale=en&layout=compact&theme=dark" alt="rbtxzsd" /></p>
+---
+
+### `01. PLAYER INFORMATION`
+
+```yaml
+PLAYER: Roberta
+CLASS: Back-end Developer
+SPECIALTY: .NET & C#
+CURRENT_LOCATION: Aarin TechFin
+MAIN_QUEST: Building scalable APIs
+STATUS: Always learning
+```
+
+Desenvolvo APIs RESTful e soluções financeiras no ecossistema .NET. Atualmente, trabalho com integrações Pix, fluxos de cash-in e cash-out, gestão de chaves e agendamentos recorrentes.
+
+Gosto de entender como as coisas funcionam por trás das telas, resolver problemas e transformar ideias em soluções.
+
+### `02. SKILL INVENTORY`
+
+**MAIN EQUIPMENT**
+
+\<p align="left"> \<img src="[https://skillicons.dev/icons?i=cs,dotnet,aws,docker,git,mongodb,mysql&theme=dark](https://skillicons.dev/icons?i=cs,dotnet,aws,docker,git,mongodb,mysql\&theme=dark)" /> \</p>
+
+**TECHNICAL ABILITIES**
+
+| Category     | Skills                                     |
+| :----------- | :----------------------------------------- |
+| Backend      | C#, .NET, ASP.NET Core, REST APIs          |
+| Architecture | SOLID, Clean Architecture, Design Patterns |
+| Databases    | SQL Server, MySQL, MongoDB, Sybase         |
+| ORM          | Entity Framework, Dapper                   |
+| Cloud        | AWS, EC2, S3, Lambda, API Gateway          |
+| Testing      | xUnit, Unit & Integration Tests            |
+| DevOps       | Docker, CI/CD, Kubernetes                  |
+| Monitoring   | Datadog                                    |
+
+### `03. CURRENT QUESTS`
+
+- [x] Enter the world of Back-end Development
+- [x] Explore the .NET ecosystem
+- [x] Work with financial technology and Pix integrations
+- [ ] Level up software architecture skills
+- [ ] Explore more about AI and LLMs
+- [ ] Build something that makes a difference
+
+### `04. PROJECT ARCHIVE`
+
+[**TO-DO-LIST API**](https://github.com/rbtxzsd/To-Do-List-Api)
+
+`C#` `ASP.NET Core` `Hexagonal Architecture`
+
+Uma API de gerenciamento de tarefas desenvolvida para aprofundar conhecimentos em .NET e arquitetura hexagonal.
+
+### `05. PLAYER STATS`
+
+\<div align="center">
+
+\<img height="160" src="[https://github-readme-stats.vercel.app/api?username=rbtxzsd&show_icons=true&hide_border=true&bg_color=171927&title_color=F2A8C7&text_color=E9E8F0&icon_color=A9D5EB&ring_color=C6B4E8](https://github-readme-stats.vercel.app/api?username=rbtxzsd\&show_icons=true\&hide_border=true\&bg_color=171927\&title_color=F2A8C7\&text_color=E9E8F0\&icon_color=A9D5EB\&ring_color=C6B4E8)" />
+
+\<img height="160" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=rbtxzsd&layout=compact&hide_border=true&bg_color=171927&title_color=F2A8C7&text_color=E9E8F0](https://github-readme-stats.vercel.app/api/top-langs/?username=rbtxzsd\&layout=compact\&hide_border=true\&bg_color=171927\&title_color=F2A8C7\&text_color=E9E8F0)" />
+
+\</div>
+
+### `06. ESTABLISH CONNECTION`
+
+\<div align="center">
+
+\<a href="[https://github.com/rbtxzsd](https://github.com/rbtxzsd)">
+\<img src="[https://img.shields.io/badge/GitHub-171927?style=for-the-badge&logo=github&logoColor=F2A8C7](https://img.shields.io/badge/GitHub-171927?style=for-the-badge\&logo=github\&logoColor=F2A8C7)" />
+\</a>
+\<a href="[https://www.linkedin.com/in/roberta-santos-9494a8279/](https://www.linkedin.com/in/roberta-santos-9494a8279/)">
+\<img src="[https://img.shields.io/badge/LinkedIn-171927?style=for-the-badge&logo=linkedin&logoColor=A9D5EB](https://img.shields.io/badge/LinkedIn-171927?style=for-the-badge\&logo=linkedin\&logoColor=A9D5EB)" />
+\</a>
+
+\<br/>
+
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0\:F2A8C7,50\:C6B4E8,100:171927&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0\:F2A8C7,50\:C6B4E8,100:171927\&height=100\&section=footer)" width="100%" />
+
+\<sub>♡ GAME OVER? NEVER. CONTINUE? ALWAYS. ♡\</sub>
+
+\</div>
+
