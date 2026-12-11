@@ -1,7 +1,5 @@
 # 🎮 ROBERTA — PLAYER PROFILE
 
-# 🎮 ROBERTA — PLAYER PROFILE
-
 ![Chiaki themed banner](assets/chiaki-banner.png)
 
 <div align="center">
