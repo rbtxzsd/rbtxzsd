@@ -7,7 +7,6 @@
 
 <br />
 
-``html
 <div class="player-info">
   <h1>Roberta Santos</h1>
   <span class="title">Ultimate Back-end Developer</span>
