@@ -1,4 +1,4 @@
-
+```html
 <!-- ======================================= -->
 <!--                  BANNER                 -->
 <!-- ======================================= -->
@@ -31,19 +31,20 @@
 ```
 
 <!-- ======================================= -->
-<!--             ABOUT ME + SKILLS           -->
+<!--                  ABOUT ME               -->
 <!-- ======================================= -->
 
-<table align="center" border="0" width="100%">
-  <tr>
-    <td width="60%" valign="top">
-      <img src="./assets/aboutMe.png" width="100%" alt="About Me"/>
-    </td>
-    <td width="40%" valign="top">
-      <img src="./assets/skills.png" width="100%" alt="Skills"/>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <img src="./assets/aboutMe.png" width="100%" alt="About Me"/>
+</p>
+
+<!-- ======================================= -->
+<!--                   SKILLS                -->
+<!-- ======================================= -->
+
+<p align="center">
+  <img src="./assets/skills.png" width="100%" alt="Skills"/>
+</p>
 
 <!-- ======================================= -->
 <!--                  FOOTER                 -->
@@ -59,12 +60,4 @@
   &nbsp;
 
   <a href="mailto:robertasantosd22@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_me-BB8CE8?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-
-  <br/><br/>
-
-  <i>Thanks for visiting my profile!</i>
-  <br/>
-  <b>Continue? Always. ♡</b>
-</p>
+    <img src="https://img.shields.io/badge/Email-Contact_me-BB8CE8?style=for-the-badge&logo=g
