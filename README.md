@@ -60,4 +60,12 @@
   &nbsp;
 
   <a href="mailto:robertasantosd22@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_me-BB8CE8?style=for-the-badge&logo=g
+    <img src="https://img.shields.io/badge/Email-Contact_me-BB8CE8?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
+
+  <br/><br/>
+
+  <i>Thanks for visiting my profile!</i>
+  <br/>
+  <b>Continue? Always. ♡</b>
+</p>
