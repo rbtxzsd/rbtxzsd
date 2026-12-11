@@ -11,20 +11,35 @@
 <!--              PLAYER PROFILE             -->
 <!-- ======================================= -->
 
-<p align="center">
-  <img src="./assets/playerProfile.png" width="100%" alt="Player Profile"/>
-</p>
+<h2 align="center">♡ Player Profile ♡</h2>
+
+```html
+<div class="player-info">
+  <h1>Roberta Santos</h1>
+  <span class="title">Back-End Developer</span>
+  <p class="about">Always learning. ♡</p>
+</div>
+
+<ul class="current-quest">
+  <li>Explore the .NET ecosystem</li>
+  <li>Develop scalable APIs</li>
+  <li>Improve software architecture skills</li>
+  <li>Master clean code and design patterns</li>
+  <li>Explore AI and LLMs</li>
+  <li>Keep leveling up!</li>
+</ul>
+```
 
 <!-- ======================================= -->
 <!--             ABOUT ME + SKILLS           -->
 <!-- ======================================= -->
 
-<table align="center" border="0">
+<table align="center" border="0" width="100%">
   <tr>
-    <td width="50%" valign="top">
+    <td width="60%" valign="top">
       <img src="./assets/aboutMe.png" width="100%" alt="About Me"/>
     </td>
-    <td width="50%" valign="top">
+    <td width="40%" valign="top">
       <img src="./assets/skills.png" width="100%" alt="Skills"/>
     </td>
   </tr>
